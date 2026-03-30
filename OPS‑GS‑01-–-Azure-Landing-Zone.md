@@ -1,5 +1,8 @@
+# **`CONTROL EXAMPLE`**
+
 ## Table of Contents
 
+- [Control Information](#Control-Information)
 - [Control Objective](#Control-Objective)
 - [Control Sub-Objectives](#Control-Sub-objectives)
 - [Control RACI](#Control-RACI)
@@ -10,6 +13,22 @@
   - [EMEA Specifics](#EMEA-Specifics)
   - [NAFTA Specifics](#NAFTA-Specifics)
 - [Control FAQ](#Control-FAQ)
+
+---
+
+## Control Information
+
+| Attribute | Value |
+|---------|-------|
+| **Status** | DRAFT \| PUBLISHED |
+| **Name** | <Control Name> |
+| **Scope** | Foundation \| Production (DTAP) \| Sandbox |
+| **Owner** | <Team / Role> |
+| **Version** | 1.0 |
+
+⬆ [Back to Table of Contents](#table-of-contents)
+
+---
 
 
 ## Control Objective
@@ -52,7 +71,7 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 - **Security / Governance teams** are consulted to ensure appropriate guardrails and compliance
 - **Application teams** are informed of provisioning, changes, and decommissioning events
 
-### Control RACI Matrix (_**EXAMPLE!!**_))
+### Control RACI Matrix  
 
 | Task ID | Description | Frequency | Responsible | Accountable | Consulted | Informed |
 |-------|------------|-----------|-------------|--------------|------------|-----------|
