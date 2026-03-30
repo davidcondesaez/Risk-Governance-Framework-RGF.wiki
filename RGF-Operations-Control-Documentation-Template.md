@@ -91,6 +91,29 @@ The following components are required to enforce the control and ensure complian
 
 ---
 
+### EMEA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in EMEA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List EMEA-specific regulatory or operational requirements (e.g. GDPR)> |
+| Notes | <Optional clarifications> |
+
+---
+
+### NAFTA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in NAFTA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List NAFTA-specific regulatory or operational requirements> |
+| Notes | <Optional clarifications> |
+
+⬆ #table-of-contents
+
+---
 ## Control FAQ
 
 _TBD_
