@@ -14,27 +14,17 @@ _Apply to all landing zones (Sandbox + Production)_
    - [[APAC specifics | OPS‑GS‑01 – Azure Landing Zone/APAC]]
    - [[EMEA specifics | OPS‑GS‑01 – Azure Landing Zone/EMEA]]
    - [[NAFTA specifics | OPS‑GS‑01 – Azure Landing Zone/NAFTA]]
-
-- [[OPS‑GS‑02 – Azure Naming Convention]]
-  - [[APAC specifics | OPS‑GS‑02 – Azure Naming Convention/APAC]]
-  - [[EMEA specifics | OPS‑GS‑02 – Azure Naming Convention/EMEA]]
-  - [[NAFTA specifics | OPS‑GS‑02 – Azure Naming Convention/NAFTA]]
+- ...
 
 #### Production (DTAP)  
-_Foundation + Production controls_
+_Apply to Production environments_
 
-- [[OPS‑CO‑04 – Azure Cost Optimization]]
-  - [[APAC specifics | OPS‑CO‑04 – Azure Cost Optimization/APAC]]
-  - [[EMEA specifics | OPS‑CO‑04 – Azure Cost Optimization/EMEA]]
-  - [[NAFTA specifics | OPS‑CO‑04 – Azure Cost Optimization/NAFTA]]
+- ...
 
 #### Sandbox  
-_Foundation + Sandbox controls_
+Apply to Sandbox environments_
 
-- [[OPS‑GS‑14 – Azure Automated Shutdown]]
-  - [[APAC specifics | OPS‑GS‑14 – Azure Automated Shutdown/APAC]]
-  - [[EMEA specifics | OPS‑GS‑14 – Azure Automated Shutdown/EMEA]]
-  - [[NAFTA specifics | OPS‑GS‑14 – Azure Automated Shutdown/NAFTA]]
+- ...
 
 ---
 
@@ -55,15 +45,7 @@ _Foundation + Sandbox controls_
 
 ## Templates
 
-- [[Control Documentation Template]]
-  - Control ID
-  - Objective
-  - Scope
-  - Implementation
-  - Responsibilities (RACI)
-  - Evidence
-  - Owner
-  - Review cadence
+- [[RGF Operations Control Documentation Template]]
 
 ---
 
