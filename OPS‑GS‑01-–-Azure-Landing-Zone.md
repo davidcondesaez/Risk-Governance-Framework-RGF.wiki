@@ -7,8 +7,6 @@
 - [Control FAQ](#control-faq)
 
 
-
-
 ## Control Objective
 
 The **Azure Landing Zone Control** aims to ensure that application and development teams have access to ready environments that are provisioned using a **zero-touch automated approach** to facilitate application migration, modernization, and innovation at scale.
@@ -48,7 +46,7 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 - **Security / Governance teams** are consulted to ensure appropriate guardrails and compliance
 - **Application teams** are informed of provisioning, changes, and decommissioning events
 
-### Control RACI Matrix (EXAMPLE!!))
+### Control RACI Matrix (_**EXAMPLE!!**_))
 
 | Task ID | Description | Frequency | Responsible | Accountable | Consulted | Informed |
 |-------|------------|-----------|-------------|--------------|------------|-----------|
@@ -69,9 +67,6 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 - **Consulted (C):** Provides input or expertise  
 - **Informed (I):** Kept up‑to‑date on progress or decisions
 
-
-
-
 [⬆ Back to Table of Contents](#table-of-contents)
 ---
 
@@ -83,6 +78,49 @@ The following components are required to enforce the control and ensure complian
 - **Azure Subscriptions**
 
 [⬆ Back to Table of Contents](#table-of-contents)
+
+---
+## Regional Specifics
+
+This section documents **region-specific deviations, additions, or clarifications** to the control where the globally defined requirements are **not fully applicable** due to regulatory, legal, operational, or organizational constraints.
+
+> **Unless explicitly stated below, the control requirements defined in the main sections apply unchanged to all regions.**
+
+---
+
+### APAC Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in APAC> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List APAC-specific regulatory or operational requirements> |
+| Notes | <Optional clarifications> |
+
+---
+
+### EMEA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in EMEA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List EMEA-specific regulatory or operational requirements (e.g. GDPR)> |
+| Notes | <Optional clarifications> |
+
+---
+
+### NAFTA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in NAFTA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List NAFTA-specific regulatory or operational requirements> |
+| Notes | <Optional clarifications> |
+
+⬆ #table-of-contents
+
 ---
 
 ## Control FAQ
