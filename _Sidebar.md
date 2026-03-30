@@ -11,9 +11,6 @@
 _Apply to all landing zones (Sandbox + Production)_
 
 - [[OPS‑GS‑01 – Azure Landing Zone]]
-   - [[APAC specifics | OPS‑GS‑01 – Azure Landing Zone/APAC]]
-   - [[EMEA specifics | OPS‑GS‑01 – Azure Landing Zone/EMEA]]
-   - [[NAFTA specifics | OPS‑GS‑01 – Azure Landing Zone/NAFTA]]
 - ...
 
 #### Production (DTAP)  
