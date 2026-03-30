@@ -1,13 +1,15 @@
 ## Table of Contents
-[TOC]
 
-
-- [Control Information](#control-information)
-- [Control Objective](#control-objective)
-- [Control Sub-Objectives](#control-sub-objectives)
-- [Control Implementation Guidance](#control-implementation-guidance)
-- [Underpinning Components](#underpinning-components)
-- [Control FAQ](#control-faq)
+- [Control Objective](#Control-Objective)
+- [Control Sub-Objectives](#Control-Sub-objectives)
+- [Control RACI](#Control-RACI)
+  - [Control RACI Matrix](#Control-RACI-Matrix)
+- [Underpinning Components](#Underpinning-Components)
+- [Regional Specifics](#Regional-Specifics)
+  - [APAC Specifics](#APAC-Specifics)
+  - [EMEA Specifics](#EMEA-Specifics)
+  - [NAFTA Specifics](#NAFTA-Specifics)
+- [Control FAQ](#Control-FAQ)
 
 
 ## Control Objective
