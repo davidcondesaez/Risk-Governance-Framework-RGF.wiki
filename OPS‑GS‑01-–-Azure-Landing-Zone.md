@@ -125,6 +125,7 @@ This section documents **region-specific deviations, additions, or clarification
 | Notes | <Optional clarifications> |
 
 [⬆ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## Control FAQ
