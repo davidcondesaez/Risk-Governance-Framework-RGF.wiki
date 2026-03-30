@@ -124,8 +124,7 @@ This section documents **region-specific deviations, additions, or clarification
 | Additional Requirements | <List NAFTA-specific regulatory or operational requirements> |
 | Notes | <Optional clarifications> |
 
-⬆ #table-of-contents
-
+[⬆ Back to Table of Contents](#table-of-contents)
 ---
 
 ## Control FAQ
