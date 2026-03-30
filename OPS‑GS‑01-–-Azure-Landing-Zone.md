@@ -39,6 +39,7 @@ By implementing this control, organizations can ensure that Azure environments a
 | **OPS-GS-01-05** | Ensure Azure Landing Zones are formally decommissioned when they are no longer required |
 
 [⬆ Back to Table of Contents](#table-of-contents)
+
 ---
 ## Control RACI
 
@@ -73,6 +74,7 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 - **Informed (I):** Kept up‑to‑date on progress or decisions
 
 [⬆ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## Underpinning Components
@@ -102,6 +104,8 @@ This section documents **region-specific deviations, additions, or clarification
 | Additional Requirements | <List APAC-specific regulatory or operational requirements> |
 | Notes | <Optional clarifications> |
 
+[⬆ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ### EMEA Specifics
@@ -112,6 +116,8 @@ This section documents **region-specific deviations, additions, or clarification
 | Deviations | <List deviations from the global control, if any> |
 | Additional Requirements | <List EMEA-specific regulatory or operational requirements (e.g. GDPR)> |
 | Notes | <Optional clarifications> |
+
+[⬆ Back to Table of Contents](#table-of-contents)
 
 ---
 
