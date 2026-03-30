@@ -1,10 +1,7 @@
-## Risk & Governance Framework (RGF)
+# Risk & Governance Framework (RGF)
 
 - [Intro](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk%E2%80%90Governance%E2%80%90Framework%E2%80%90RGF-Intro)
-- [[Control Framework]]
-- [[RGF Controls]]
-
----
+- [RGF Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)]
 
 ## RGF Controls
 
@@ -14,9 +11,9 @@
 _Apply to all landing zones (Sandbox + Production)_
 
 - [[OPS‑GS‑01 – Azure Landing Zone]]
-  - [[APAC specifics | OPS‑GS‑01 – Azure Landing Zone/APAC]]
-  - [[EMEA specifics | OPS‑GS‑01 – Azure Landing Zone/EMEA]]
-  - [[NAFTA specifics | OPS‑GS‑01 – Azure Landing Zone/NAFTA]]
+   - [[APAC specifics | OPS‑GS‑01 – Azure Landing Zone/APAC]]
+   - [[EMEA specifics | OPS‑GS‑01 – Azure Landing Zone/EMEA]]
+   - [[NAFTA specifics | OPS‑GS‑01 – Azure Landing Zone/NAFTA]]
 
 - [[OPS‑GS‑02 – Azure Naming Convention]]
   - [[APAC specifics | OPS‑GS‑02 – Azure Naming Convention/APAC]]
