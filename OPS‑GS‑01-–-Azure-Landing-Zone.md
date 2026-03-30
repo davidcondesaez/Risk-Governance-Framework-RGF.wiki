@@ -37,23 +37,40 @@ By implementing this control, organizations can ensure that Azure environments a
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ---
+## Control RACI
 
-## Control Implementation Guidance
+The following tasks must be performed to enforce the control and ensure ongoing compliance.
 
-> **Microsoft Internal – Start**
+### RACI Overview
 
-This section outlines a **high-level, implementation-agnostic approach** for achieving the defined sub-objectives through both technical and non-technical means.  
-The actual implementation may vary depending on the **Azure services, tooling, and operating model** used by the organization.
+- **Cloud Foundation Team** is **Responsible** for **Platform (Core) Landing Zones**
+- **Cloud Operations Team** is **Responsible** for **Application Landing Zones**
+- **Security / Governance teams** are consulted to ensure appropriate guardrails and compliance
+- **Application teams** are informed of provisioning, changes, and decommissioning events
 
-| Sub-Objective ID | Implementation Approach |
-|-----------------|------------------------|
-| **OPS-GS-01-01** | Provisioning of Azure subscriptions is fully automated using Infrastructure-as-Code and CI/CD pipelines (e.g. an end-to-end automated vending process that produces a ready-to-use subscription). |
-| **OPS-GS-01-02** | The Azure Landing Zone is configured with a service principal that enables automated IaC deployments. An IaC repository is provisioned, and the service principal is federated to support secure, automated infrastructure deployment. |
-| **OPS-GS-01-03** | Different archetypes of Azure Landing Zones are placed under the appropriate Management Groups (e.g. corporate, online, sandbox) to enforce the correct governance guardrails. |
-| **OPS-GS-01-04** | Azure Landing Zones must support the software development lifecycle by providing segregated environments such as Development, Test, User Acceptance, and Production. |
-| **OPS-GS-01-05** | A defined process, supported by automation, exists to formally decommission Azure Landing Zones when they are no longer required. |
+### Control RACI Matrix (EXAMPLE!!))
 
-> **Microsoft Internal – End**
+| Task ID | Description | Frequency | Responsible | Accountable | Consulted | Informed |
+|-------|------------|-----------|-------------|--------------|------------|-----------|
+| **OPS-GS-01-T01** | Define standard Azure Landing Zone architecture using Infrastructure‑as‑Code (IaC) | On change | Cloud Foundation Team | Cloud Platform Owner | Security / Governance | Cloud Ops, App Teams |
+| **OPS-GS-01-T02** | Implement automated subscription vending (zero-touch provisioning) | On demand | Cloud Foundation Team | Cloud Platform Owner | Cloud Ops | App Teams |
+| **OPS-GS-01-T03** | Provision and maintain service principals and service connections for IaC deployments | On change | Cloud Foundation Team | Cloud Platform Owner | Security | Cloud Ops |
+| **OPS-GS-01-T04** | Assign Landing Zones to appropriate Management Groups based on environment purpose | On provisioning | Cloud Foundation Team | Cloud Platform Owner | Security / Governance | Cloud Ops |
+| **OPS-GS-01-T05** | Provision application-specific Landing Zones using approved patterns | On demand | Cloud Operations Team | App Owning Team | Cloud Foundation Team | App Teams |
+| **OPS-GS-01-T06** | Ensure segregation of environments (Sandbox, Dev, Test, Acceptance, Production) | On provisioning | Cloud Operations Team | App Owning Team | Security | App Teams |
+| **OPS-GS-01-T07** | Decommission Azure Landing Zones that are no longer required | On demand | Cloud Operations Team | App Owning Team | Security / Governance | Cloud Foundation Team |
+
+---
+
+### RACI Legend
+
+- **Responsible (R):** Performs the task  
+- **Accountable (A):** Ultimately answerable for correct completion  
+- **Consulted (C):** Provides input or expertise  
+- **Informed (I):** Kept up‑to‑date on progress or decisions
+
+
+
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ---
