@@ -9,22 +9,23 @@
 - ...
 ---
 ## [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security)
-- [[Foundation | RGF‑Security/Foundation]]
-  - Baseline security controls for all platforms and applications
-- [[Production | RGF‑Security/Production]]
-  - Controls required for live / business‑critical workloads
-- [[Advanced | RGF‑Security/Advanced]]
-  - Higher‑maturity security controls (advanced detection, automation, posture)
-- [[Sandbox | RGF‑Security/Sandbox]]
-  - Lightweight security controls for experimentation
-- [[Standard | RGF‑Security/Standard]]
-  - Cross‑cutting security standards applicable across all levels
+#### Foundation 
+  - ...
+#### Production 
+  - ...
+#### Advanced 
+  - ...
+#### Sandbox  
+  - ...
+#### Standard  
+  - ...
 
 ---
 
 ## Templates
 
 - [[RGF Operations Control Documentation Template]]
+- [[RGF Security Control Documentation Template]]
 
 ---
 
