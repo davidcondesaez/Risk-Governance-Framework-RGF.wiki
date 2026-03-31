@@ -1,11 +1,11 @@
 #  [Risk & Governance Framework (RGF)](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)
 ## [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Operations)
-### Foundation  
+#### Foundation  
 - [[OPS‑GS‑01 – Azure Landing Zone]]
 - ...
-### Production (DTAP)  
+#### Production (DTAP)  
 - ...
-### Sandbox  
+#### Sandbox  
 - ...
 ---
 ## [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security)
