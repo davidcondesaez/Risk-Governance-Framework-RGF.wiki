@@ -6,18 +6,13 @@ _Last modified: <Date>_
 ---
 
 ## Table of Contents
-- #control-information
-- #control-objective
-- #control-sub-objectives
-- #technical-implementation-rgf-sec-xx
-- #underpinning-components
-- #control-faq
 
 - [Control Information](#Control-Information)
 - [Control Objective](#Control-Objective)
 - [Control Sub-Objectives](#Control-Sub-objectives)
-- [Control RACI](#Control-RACI)
-  - [Control RACI Matrix](#Control-RACI-Matrix)
+- [Technical Implementation – RGF-SEC-XX](#Technical-Implementation–RGF-SEC-XX)
+  - [Overview](#Overview)
+  - [RGF-SEC-XX Initiative Structure](#RGF-SEC-XX-Initiative-Structure)
 - [Underpinning Components](#Underpinning-Components)
 - [Regional Specifics](#Regional-Specifics)
   - [APAC Specifics](#APAC-Specifics)
@@ -105,6 +100,52 @@ The following components are typically required to enforce this control:
 - Policy Enforcement Mechanism
 
 ⬆ #table-of-contents
+
+---
+## Regional Specifics
+
+This section documents **region-specific deviations, additions, or clarifications** to the control where the globally defined requirements are **not fully applicable** due to regulatory, legal, operational, or organizational constraints.
+
+> **Unless explicitly stated below, the control requirements defined in the main sections apply unchanged to all regions.**
+
+---
+
+### APAC Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in APAC> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List APAC-specific regulatory or operational requirements> |
+| Notes | <Optional clarifications> |
+
+[⬆ Back to Table of Contents](#table-of-contents)
+
+---
+
+### EMEA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in EMEA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List EMEA-specific regulatory or operational requirements (e.g. GDPR)> |
+| Notes | <Optional clarifications> |
+
+[⬆ Back to Table of Contents](#table-of-contents)
+
+---
+
+### NAFTA Specifics
+
+| Area | Description |
+|----|-------------|
+| Applicability | <Describe whether the control applies fully, partially, or with constraints in NAFTA> |
+| Deviations | <List deviations from the global control, if any> |
+| Additional Requirements | <List NAFTA-specific regulatory or operational requirements> |
+| Notes | <Optional clarifications> |
+
+[⬆ Back to Table of Contents](#table-of-contents)
 
 ---
 
