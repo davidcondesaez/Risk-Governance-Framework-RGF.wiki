@@ -1,11 +1,11 @@
 # Risk & Governance Framework (RGF)
 
 - [Intro](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk%E2%80%90Governance%E2%80%90Framework%E2%80%90RGF-Intro)
-- [RGF Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)]
+- [RGF Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)
 
 ## RGF Controls
 
-### RGF Operations
+### [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Operations)
 
 #### Foundation  
 _Apply to all landing zones (Sandbox + Production)_
