@@ -1,26 +1,15 @@
-# Risk & Governance Framework (RGF)
-
-- [Intro](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk%E2%80%90Governance%E2%80%90Framework%E2%80%90RGF-Intro)
-- [RGF Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)
-
+#  [Risk & Governance Framework (RGF)](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)
 ## RGF Controls
-
 ### [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Operations)
-
 #### Foundation  
 - [[OPS‑GS‑01 – Azure Landing Zone]]
 - ...
-
 #### Production (DTAP)  
 - ...
-
 #### Sandbox  
 - ...
-
 ---
-
 ### [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security)
-
 - [[Foundation | RGF‑Security/Foundation]]
   - Baseline security controls for all platforms and applications
 - [[Production | RGF‑Security/Production]]
