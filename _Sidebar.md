@@ -1,6 +1,6 @@
 #  [Risk & Governance Framework (RGF)](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls)
-## [Risk Register](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk-Register)
-## [Threat Catalog](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Threat-Catalog)
+### [Risk Register](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk-Register)
+### [Threat Catalog](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Threat-Catalog)
 ## [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Operations)
 #### Foundation  
 - [[OPS‑GS‑01 – Azure Landing Zone]]
