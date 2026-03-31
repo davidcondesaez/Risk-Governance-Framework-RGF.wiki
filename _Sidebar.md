@@ -8,24 +8,18 @@
 ### [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Operations)
 
 #### Foundation  
-_Apply to all landing zones (Sandbox + Production)_
-
 - [[OPS‑GS‑01 – Azure Landing Zone]]
 - ...
 
 #### Production (DTAP)  
-_Apply to Production environments_
-
 - ...
 
 #### Sandbox  
-Apply to Sandbox environments_
-
 - ...
 
 ---
 
-### RGF Security
+### [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Security)
 
 - [[Foundation | RGF‑Security/Foundation]]
   - Baseline security controls for all platforms and applications
