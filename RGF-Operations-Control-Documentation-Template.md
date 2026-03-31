@@ -139,8 +139,6 @@ This section documents **region-specific deviations, additions, or clarification
 [⬆ Back to Table of Contents](#table-of-contents)
 
 ---
-
----
 ## Control FAQ
 
 _TBD_
