@@ -19,7 +19,7 @@
 
 ---
 
-### [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Controls/RGF-Security)
+### [RGF Security](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security)
 
 - [[Foundation | RGF‑Security/Foundation]]
   - Baseline security controls for all platforms and applications
