@@ -13,6 +13,18 @@ _Last modified: <Date>_
 - #underpinning-components
 - #control-faq
 
+- [Control Information](#Control-Information)
+- [Control Objective](#Control-Objective)
+- [Control Sub-Objectives](#Control-Sub-objectives)
+- [Control RACI](#Control-RACI)
+  - [Control RACI Matrix](#Control-RACI-Matrix)
+- [Underpinning Components](#Underpinning-Components)
+- [Regional Specifics](#Regional-Specifics)
+  - [APAC Specifics](#APAC-Specifics)
+  - [EMEA Specifics](#EMEA-Specifics)
+  - [NAFTA Specifics](#NAFTA-Specifics)
+- [Control FAQ](#Control-FAQ)v
+
 ---
 
 ## Control Information
