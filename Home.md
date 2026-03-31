@@ -14,19 +14,19 @@ RGF brings together **operations, security, risk, and threat perspectives** into
 
 The RGF is organized into four core pillars:
 
-### **Operations Controls**
+### **[RGF Operation Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Operations)**
 Define how cloud platforms and workloads are designed, provisioned, operated, and decommissioned.  
 These controls ensure consistency, reliability, scalability, and alignment with governance guardrails across environments such as Foundation, Production, and Sandbox.
 
-### **Security Controls**
+### **[RGF Security Controls](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security)**
 Define security requirements to protect identities, data, infrastructure, and workloads against threats.  
 Security controls are structured by maturity levels (e.g. Foundation, Production, Advanced) and focus on prevention, detection, and response.
 
-### **Risk Register**
+### **[Risk Register](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Risk-Register)**
 Documents identified risks, including their status, impact, and rationale.  
 The Risk Register provides traceability between **business risk**, **technical exposure**, and the **controls** designed to mitigate that risk.
 
-### **Threat Catalog**
+### **[Threat Catalog](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Threat-Catalog)**
 Describes relevant threat scenarios, threat actors, and attack methods applicable to the cloud environment.  
 The Threat Catalog supports threat-informed defense by mapping threats to risks and to the security and operational controls that address them.
 
