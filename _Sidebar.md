@@ -24,8 +24,8 @@
 
 ## Templates
 
-- [[RGF Operations Control Documentation Template]]
-- [RGF Security Control Documentation Template](/Risk-Governance-Framework-RGF/wiki/RGF-Security-Control-Documentation-Template)
+- [RGF Operations Control Documentation Template](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Operations-Control-Documentation-Template)
+- [RGF Security Control Documentation Template](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Security-Control-Documentation-Template)
 
 ---
 
