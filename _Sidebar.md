@@ -3,7 +3,7 @@
 ### [Threat Catalog](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/Threat-Catalog)
 ## [RGF Operations](https://github.com/davidcondesaez/Risk-Governance-Framework-RGF/wiki/RGF-Operations)
 #### Foundation  
-- [[OPS‑GS‑01 – Azure Landing Zone]]
+- [[OPS‑GS‑01 – Cloud Landing Zone]]
 - ...
 #### Production (DTAP)  
 - ...
