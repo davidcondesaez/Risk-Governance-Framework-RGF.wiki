@@ -33,7 +33,7 @@
 
 ## Control Objective
 
-The **Cloud Environment Baseline" Control aims to ensure that application and development teams have access to ready environments that are provisioned using a **zero-touch automated approach** to facilitate application migration, modernization, and innovation at scale.
+The **Cloud Environment Baseline** Control aims to ensure that application and development teams have access to ready environments that are provisioned using a **zero-touch automated approach** to facilitate application migration, modernization, and innovation at scale.
 
 This control ensures that cloud environments are:
 
@@ -98,7 +98,7 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 
 ## Underpinning Components
 
-The following **Azure components** are required to enforce the control and ensure compliance:
+The following **cloud components** are required to enforce the control and ensure compliance:
 
 - **Azure Management Groups**
 - **Azure Subscriptions**
