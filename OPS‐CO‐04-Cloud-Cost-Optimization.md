@@ -1,4 +1,4 @@
-# Azure Cost Optimization Control
+# **`CONTROL EXAMPLE`**
 
 ## Table of Contents
 
