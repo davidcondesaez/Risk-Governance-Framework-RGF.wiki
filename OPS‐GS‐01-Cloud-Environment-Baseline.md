@@ -75,13 +75,13 @@ The following tasks must be performed to enforce the control and ensure ongoing 
 
 | Task ID | Description | Frequency | Responsible | Accountable | Consulted | Informed |
 |-------|------------|-----------|-------------|--------------|------------|-----------|
-| **OPS-GS-01-T01** | Define standard Cloud Environments (Landing Zones) architecture using Infrastructure‑as‑Code (IaC) | On change | Cloud Foundation Team | Cloud Platform Owner | Security / Governance | Cloud Ops, App Teams |
-| **OPS-GS-01-T02** | Implement automated subscription vending (zero-touch provisioning) | On demand | Cloud Foundation Team | Cloud Platform Owner | Cloud Ops | App Teams |
-| **OPS-GS-01-T03** | Provision and maintain service principals and service connections for IaC deployments | On change | Cloud Foundation Team | Cloud Platform Owner | Security | Cloud Ops |
-| **OPS-GS-01-T04** | Assign Cloud Environments (Landing Zones) to appropriate Management Groups based on environment purpose | On provisioning | Cloud Foundation Team | Cloud Platform Owner | Security / Governance | Cloud Ops |
-| **OPS-GS-01-T05** | Provision application-specific Cloud Environments (Landing Zones) using approved patterns | On demand | Cloud Operations Team | App Owning Team | Cloud Foundation Team | App Teams |
-| **OPS-GS-01-T06** | Ensure segregation of environments (Sandbox, Dev, Test, Acceptance, Production) | On provisioning | Cloud Operations Team | App Owning Team | Security | App Teams |
-| **OPS-GS-01-T07** | Decommission cloud Landing Zones that are no longer required | On demand | Cloud Operations Team | App Owning Team | Security / Governance | Cloud Foundation Team |
+| **OPS-GS-01-T01** | Define standard Cloud Environments (Landing Zones) architecture using Infrastructure‑as‑Code (IaC) | On change | | | | |
+| **OPS-GS-01-T02** | Implement automated subscription vending (zero-touch provisioning) | On demand | | | | |
+| **OPS-GS-01-T03** | Provision and maintain service principals and service connections for IaC deployments | On change | | | | |
+| **OPS-GS-01-T04** | Assign Cloud Environments (Landing Zones) to appropriate Management Groups based on environment purpose | On provisioning | | | | |
+| **OPS-GS-01-T05** | Provision application-specific Cloud Environments (Landing Zones) using approved patterns | On demand |  | | | |
+| **OPS-GS-01-T06** | Ensure segregation of environments (Sandbox, Dev, Test, Acceptance, Production) | On provisioning | | | | |
+| **OPS-GS-01-T07** | Decommission cloud Landing Zones that are no longer required | On demand | | | | |
 
 ---
 
